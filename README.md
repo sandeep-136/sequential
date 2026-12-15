@@ -11,7 +11,7 @@ A project by Sandeep Sagar
   <img src="docs/mobile-check.png" alt="Sequential benchmark and the check-your-own-result box" width="300">
 </p>
 
-## What it does
+## What it is
 
 - Simulates two-arm tests: 200 visitors per arm per day for 14 days, base conversion rate 10%, with a true relative effect you choose (none, +5%, +10%, +20%).
 - Compares four stopping rules on the same simulated data:
@@ -35,6 +35,8 @@ Everything is NumPy and the standard library. The normal tail, critical values a
 | +10% | 22.1% (day 14.0) | 40.7% (day 10.8) | 9.3% (day 13.4) | 21.9% (day 13.4) |
 | +20% | 65.3% (day 14.0) | 77.0% (day 7.8) | 38.6% (day 11.8) | 63.7% (day 11.6) |
 
+## Limits
+
 Read it with care:
 
 - With no effect, checking daily and stopping at p < 0.05 raised false alarms from about 5% to about 22% in this setup.
@@ -52,7 +54,7 @@ Read it with care:
 - peeking giving more than 15% false alarms while the single look stays between 3% and 7%;
 - the first-crossing rule, determinism for a seed, and API validation.
 
-## Run it
+## How to run it
 
 ```
 pip install -r requirements.txt
